@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="URBANWEAR — streetwear made for individuality. Discover oversized tees, hoodies and everyday essentials.">
+  <title>URBANWEAR — Not Made to Fit In</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">NEW DROPS EVERY FRIDAY <span>/</span> FREE SHIPPING OVER ₹1,999 <span>/</span> 15-DAY RETURNS <span>/</span> NOT MADE TO FIT IN.</div>
+
+  <header class="site-header" id="top">
+    <a class="logo" href="#top" aria-label="Urbanwear home">URBAN<span>WEAR</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><i></i><i></i></button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="#top">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#collections">Collections</a>
+      <a href="#about">About</a>
+    </nav>
+    <button class="cart-trigger" aria-label="Open shopping bag">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 13H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg>
+      <span class="cart-count">0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero section-pad">
+      <div class="hero-copy">
+        <p class="eyebrow pill">FRESH DROP 01 <span>/</span> OUT NOW</p>
+        <h1>NOT MADE<br><em>TO FIT IN.</em></h1>
+        <p class="hero-sub">Born from the streets. Built for individuality.</p>
+        <div class="hero-actions">
+          <a class="button button-orange" href="#shop">Explore collection <span>→</span></a>
+          <a class="button button-outline" href="#collections">Watch lookbook</a>
+        </div>
+        <div class="stats">
+          <div><strong>50K+</strong><small>community members</small></div>
+          <div><strong>120+</strong><small>limited drops</small></div>
+          <div><strong>4.9</strong><small>average rating</small></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="orange-orbit"></div>
+        <img src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=1000&q=85" alt="Streetwear model wearing an oversized outfit">
+        <div class="image-label"><span>01 / THE EVERYDAY DROP</span><strong>URBAN HOODIE / ₹2,499</strong></div>
+      </div>
+      <div class="hero-index">U.W. — 001 / 025</div>
+    </section>
+
+    <section class="shop-section section-pad" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE LATEST ROTATION</p><h2>FRESH DROPS<span>.</span></h2></div>
+        <a class="text-link" href="#shop">Shop all <span>↗</span></a>
+      </div>
+      <div class="product-grid">
+        <article class="product-card" data-category="tees" data-name="Oversized Graphic Tee" data-price="1299">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=85" alt="Black oversized graphic T-shirt"><span class="badge">BEST SELLER</span><button class="quick-add" aria-label="Quick add Oversized Graphic Tee">+</button></div>
+          <p class="category">TEES</p><h3>Oversized Graphic Tee</h3><p class="price">₹1,299</p>
+          <button class="add-button">Add to cart <span>+</span></button>
+        </article>
+        <article class="product-card" data-category="hoodies" data-name="Urban Hoodie" data-price="2499">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=800&q=85" alt="Urban hoodie"><span class="badge badge-light">NEW</span><button class="quick-add" aria-label="Quick add Urban Hoodie">+</button></div>
+          <p class="category">HOODIES</p><h3>Urban Hoodie</h3><p class="price">₹2,499</p>
+          <button class="add-button">Add to cart <span>+</span></button>
+        </article>
+        <article class="product-card" data-category="bottoms" data-name="Cargo Street Pants" data-price="1999">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=85" alt="Streetwear outfit with cargo-style trousers"><button class="quick-add" aria-label="Quick add Cargo Street Pants">+</button></div>
+          <p class="category">BOTTOMS</p><h3>Cargo Street Pants</h3><p class="price">₹1,999</p>
+          <button class="add-button">Add to cart <span>+</span></button>
+        </article>
+        <article class="product-card" data-category="essentials" data-name="Essential Streetwear Tee" data-price="999">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=800&q=85" alt="Minimal streetwear T-shirt"><button class="quick-add" aria-label="Quick add Essential Streetwear Tee">+</button></div>
+          <p class="category">ESSENTIALS</p><h3>Essential Streetwear Tee</h3><p class="price">₹999</p>
+          <button class="add-button">Add to cart <span>+</span></button>
+        </article>
+      </div>
+      <p class="micro-note">Hover over a product to reveal the quick-add button. Built for the daily rotation.</p>
+    </section>
+
+    <section class="collections-section section-pad" id="collections">
+      <div class="section-heading"><div><p class="eyebrow">FIND YOUR UNIFORM</p><h2>SHOP BY STYLE<span>.</span></h2></div></div>
+      <div class="collection-grid">
+        <a class="collection-card collection-large" href="#shop" data-filter="tees">
+          <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1200&q=85" alt="Oversized streetwear look">
+          <span class="collection-number">01 / 03</span><span class="collection-title">OVERSIZED TEES</span><span class="round-arrow">↗</span>
+        </a>
+        <a class="collection-card" href="#shop" data-filter="hoodies">
+          <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=1000&q=85" alt="Hoodie collection">
+          <span class="collection-number">02 / 03</span><span class="collection-title">HOODIES</span><span class="round-arrow">↗</span>
+        </a>
+        <a class="collection-card" href="#shop" data-filter="essentials">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1000&q=85" alt="Everyday streetwear essentials">
+          <span class="collection-number">03 / 03</span><span class="collection-title">STREETWEAR ESSENTIALS</span><span class="round-arrow">↗</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="about-section section-pad" id="about">
+      <div class="about-image"><img src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=1100&q=85" alt="Urbanwear editorial fashion portrait"><span>BUILT DIFFERENT. WORN YOUR WAY.</span></div>
+      <div class="about-copy"><p class="eyebrow dark-eyebrow">ABOUT URBANWEAR</p><h2>MORE THAN<br>JUST CLOTHING<span>.</span></h2>
+        <p>URBANWEAR was born on the streets, where style is a statement and nobody waits for permission. Every piece is cut oversized and built to be worn loud. We stand for individuality, confidence and the urban culture that raised us.</p>
+        <div class="values"><span>INDIVIDUALITY</span><span>CONFIDENCE</span><span>URBAN CULTURE</span></div>
+        <a class="dark-link" href="#footer">Get to know us <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="reviews-section section-pad">
+      <div class="section-heading"><div><p class="eyebrow">DON'T JUST TAKE OUR WORD</p><h2>STREET APPROVED<span>.</span></h2></div><p class="review-score">4.9 / 5 from 2,300+ reviews</p></div>
+      <div class="review-grid">
+        <article class="review-card"><div class="stars">★★★★★</div><p>Best oversized fit I've found. The tee holds its shape wash after wash.</p><div class="reviewer"><strong>ARJUN M.</strong><small>Mumbai</small></div></article>
+        <article class="review-card"><div class="stars">★★★★★</div><p>The hoodie is heavy, soft and unreal. Everyone asks where it is from.</p><div class="reviewer"><strong>RIYA S.</strong><small>Delhi</small></div></article>
+        <article class="review-card"><div class="stars">★★★★★</div><p>Cargo pants with real pockets and a perfect drop. Fast shipping too.</p><div class="reviewer"><strong>KABIR T.</strong><small>Bengaluru</small></div></article>
+      </div>
+    </section>
+
+    <section class="newsletter-section section-pad">
+      <div><p class="eyebrow">THE INNER CIRCLE</p><h2>STAY IN THE CULTURE<span>.</span></h2><p>Subscribe for exclusive drops, new collections and special offers.</p></div>
+      <form class="newsletter-form">
+        <label class="sr-only" for="email">Email address</label><input id="email" type="email" placeholder="Enter your email address" required>
+        <button class="button button-dark" type="submit">Subscribe <span>→</span></button>
+        <p class="form-message" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer section-pad" id="footer">
+    <div class="footer-top">
+      <div class="footer-brand"><a class="logo" href="#top">URBAN<span>WEAR</span></a><p>NOT MADE TO FIT IN.</p></div>
+      <div class="footer-column"><h4>COMPANY</h4><a href="#about">About us</a><a href="mailto:hello@urbanwear.example">Contact</a></div>
+      <div class="footer-column"><h4>FOLLOW</h4><a href="https://instagram.com" target="_blank" rel="noreferrer">Instagram ↗</a><a href="https://pinterest.com" target="_blank" rel="noreferrer">Pinterest ↗</a></div>
+      <div class="footer-column"><h4>HELP</h4><a href="#footer">Shipping & Returns</a><a href="#footer">Privacy Policy</a></div>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year"></span> URBANWEAR. All rights reserved.</span><a href="#top">BACK TO TOP ↑</a></div>
+  </footer>
+
+  <div class="cart-backdrop" hidden></div>
+  <aside class="cart-drawer" aria-label="Shopping bag" aria-hidden="true">
+    <div class="cart-head"><div><p class="eyebrow">YOUR SELECTION</p><h2>YOUR BAG <span class="cart-count-inline">(0)</span></h2></div><button class="cart-close" aria-label="Close bag">×</button></div>
+    <div class="cart-items"><p class="empty-cart">Your bag is empty.<br><span>Find something that feels like you.</span></p></div>
+    <div class="cart-footer"><div class="cart-total"><span>Subtotal</span><strong>₹0</strong></div><p>Shipping and taxes calculated at checkout.</p><button class="button button-orange checkout-button">Continue to checkout <span>→</span></button></div>
+  </aside>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
